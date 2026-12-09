@@ -1,6 +1,6 @@
 # 🗺️ sanity-plugin-sitemap-pro
 
-A fully customizable plugin to generate SEO-friendly **XML sitemaps** for Sanity Studio v3.
+A fully customizable plugin to generate SEO-friendly **XML sitemaps** for Sanity Studio v6 and v7.
 
 ---
 ## ✨ Features

@@ -1,5 +1,5 @@
 import { createClient } from '@sanity/client'
-import { generateSitemap, generateSplitSitemaps } from './dist/index.mjs' // Built ESM output
+import { generateSitemap, generateSplitSitemaps } from './dist/index.js' // Built ESM output
 
 const client = createClient({
   projectId: 'xxxxxxxxx',        // ✅ Replace with your actual project ID
